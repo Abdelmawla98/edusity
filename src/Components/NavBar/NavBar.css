@@ -12,15 +12,11 @@ nav{
     align-items: center;
     z-index: 10;
 }
-.container{
-    padding-left: 10%;
-    padding-right: 10%;
-}
 .logo{
    width: 180px;
 }
 nav ul{
-    width: 50%;
+    width: 60%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -29,19 +25,47 @@ ul li{
     list-style: none;
     font-size: 16px;
 }
-.btn{
-    background: white;
-    color: #212121;
-    padding: 14px 25px;
-    border-radius: 30px;
-    cursor: pointer;
-    border: 0;
-    outline: 0;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
+.dark-nav{
+    background: #212EA0;
+    transition: all .5s;
 }
-.btn img{
-    width: 20px;
-    margin-left: 10px;
+.menu-icon{
+    display: none;
+}
+@media (max-width:1200px) {
+    .container{
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+}
+@media (max-width:840px){
+    nav{
+        padding: 15px 0;
+    }
+    nav ul{
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        width: 200px;
+        right: 0;
+        background: #212EA0;
+        z-index: -1;
+        padding-top: 70px;
+        transition: .5s;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    nav ul li{
+        display: block;
+        margin: 25px 40px;
+    }  
+    .menu-icon{
+        display: block;
+        width: 30px;
+        cursor: pointer;
+    }
+    .hide-mobile-menu{
+        right: -200px;
+    }
 }
